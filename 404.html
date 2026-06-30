@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting - Chiwon Lee</title>
+  <script>
+    (function () {
+      var redirects = {
+        '/portfolio/cna.html': 'https://chiwon-lee.github.io/case-studies/cna.html',
+        '/portfolio/ai-prototyping.html': 'https://chiwon-lee.github.io/case-studies/ai-prototyping.html',
+        '/portfolio/wra.html': 'https://chiwon-lee.github.io/case-studies/wra.html'
+      };
+      var target = redirects[window.location.pathname];
+      if (target) {
+        window.location.replace(target);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>That page moved. Choose a case study:</p>
+  <ul>
+    <li><a href="https://chiwon-lee.github.io/case-studies/cna.html">Contract Negotiation Agent</a></li>
+    <li><a href="https://chiwon-lee.github.io/case-studies/ai-prototyping.html">AI Prototyping Task Force</a></li>
+    <li><a href="https://chiwon-lee.github.io/case-studies/wra.html">Workflow Routing Agent</a></li>
+  </ul>
+</body>
+</html>
