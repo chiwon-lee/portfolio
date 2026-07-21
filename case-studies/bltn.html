@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLTN Crime Intelligence Platform — Chiwon Lee</title>
+  <link rel="stylesheet" href="../css/style.css?v=bltn-1">
+</head>
+<body>
+  <nav class="nav">
+    <a href="../index.html?v=bltn-1" class="nav-logo"><img src="../images/profile.jpg" alt="Chiwon Lee"></a>
+    <div class="nav-links">
+      <a href="../index.html?v=bltn-1">Portfolio</a><a href="../about.html">About</a><a href="../contact.html">Contact</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-menu').classList.toggle('open'); this.classList.toggle('active')"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="nav-menu">
+    <a href="../index.html?v=bltn-1" onclick="document.querySelector('.nav-menu').classList.remove('open')">Portfolio</a>
+    <a href="../about.html" onclick="document.querySelector('.nav-menu').classList.remove('open')">About</a>
+    <a href="../contact.html" onclick="document.querySelector('.nav-menu').classList.remove('open')">Contact</a>
+  </div>
+
+  <div class="page-content">
+    <article class="case-study">
+      <section class="cna-hero">
+        <p class="cna-kicker">BLTN Crime Intelligence Platform</p>
+        <h1 class="cs-title">Helping law enforcement officers connect data and resolve more crimes</h1>
+        <div class="cs-meta">
+          <span>Multitude Insights</span><span class="sep">|</span><span>Web, Social Impact, AI</span><span class="sep">|</span><span>2023</span><span class="sep">|</span><span>UX Lead</span>
+        </div>
+        <div class="cs-hero-image"><img src="../images/bltn_hero.png" alt="BLTN map interface connecting a residential burglary to related crime intelligence across Boston"></div>
+        <p class="cs-caption">BLTN combined geospatial intelligence, case records, and AI-suggested links in one secure collaboration workspace.</p>
+        <div class="cna-overview-lines">
+          <p class="cs-text">BLTN is an AI-powered collaboration platform that helps law enforcement officers resolve crimes by finding connections across fragmented, unstructured data.</p>
+          <p class="cs-text">As UX Lead, I guided a year-long redesign spanning research, information architecture, end-to-end workflows, usability testing, and a scalable design system.</p>
+          <p class="cs-text">The platform increased monthly active usage by 300%, drove a 400%+ increase in uploaded intelligence, and contributed to a 50% increase in crimes marked resolved.</p>
+        </div>
+        <div class="cna-summary">
+          <div class="cna-summary-card"><p class="label">Product</p><p class="value">AI-powered law-enforcement collaboration platform</p></div>
+          <div class="cna-summary-card"><p class="label">Scope</p><p class="value">Research, IA, UI/UX, testing, and design system</p></div>
+          <div class="cna-summary-card"><p class="label">Timeline</p><p class="value">Aug 2022–Jul 2023</p></div>
+          <div class="cna-summary-card"><p class="label">Team</p><p class="value">UX Lead, 2 designers, PM, legal PM, VP Engineering, and engineers</p></div>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Background</h2>
+        <div class="cna-callout"><p class="cs-text">Multitude Insights set out to help agencies solve crimes faster by applying AI and natural-language processing to the unstructured information they already held.</p></div>
+        <p class="cs-text">The GovTech startup operated in a security-sensitive environment and maintained FBI CJIS certification. Its business goal was to contract with 100 police departments by the end of Q4 2023, which required a platform that could scale across agencies without weakening trust, usability, or compliance.</p>
+        <div class="cna-work-grid">
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Data challenge</strong></div><div class="cna-work-body">Evidence, reports, people, locations, and conversations were distributed across different records and departments.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Coordination challenge</strong></div><div class="cna-work-body">Officers needed to collaborate across jurisdictions while maintaining clear ownership and secure access.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Time challenge</strong></div><div class="cna-work-body">Administrative work reduced the time officers could spend investigating patterns and resolving cases.</div></div>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Problem</h2>
+        <div class="cna-callout"><p class="cs-text">How might we help law enforcement officers coordinate fragmented data so they can solve more crimes?</p></div>
+        <div class="cna-problem-visual">
+          <div class="cna-problem-stat"><p class="cna-problem-number">50%+</p><p class="cna-problem-title">Cases unresolved</p><p class="cna-problem-copy">More than half of homicide cases remained unresolved while relevant information sat in disconnected systems.</p></div>
+          <div class="cna-problem-stat"><p class="cna-problem-number">89%</p><p class="cna-problem-title">Need collaboration</p><p class="cna-problem-copy">of surveyed officers said they needed a shared platform for coordinating information.</p></div>
+          <div class="cna-problem-stat"><p class="cna-problem-number">90%</p><p class="cna-problem-title">Administrative burden</p><p class="cna-problem-copy">of surveyed officers said administrative work limited the time available to solve cases.</p></div>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Research &amp; Definition</h2>
+        <p class="cs-text">I combined heuristic evaluation, officer interviews, persona development, competitive analysis, affinity mapping, and weekly C-suite reviews to clarify the product's most important jobs and constraints.</p>
+        <div class="cs-image"><img src="../images/bltn_persona_ia.png" alt="Police officer persona and updated crime-intelligence information architecture"></div>
+        <p class="cs-caption">The primary persona prioritized faster sharing, relevant-case discovery, and cross-department collaboration; the IA translated those needs into consistent crime-record structures.</p>
+        <div class="cna-work-grid">
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Discover</strong></div><div class="cna-work-body">Audited heuristic issues, interviewed users, created the officer persona, and analyzed competing tools.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Define</strong></div><div class="cna-work-body">Organized pain points, aligned on non-functional requirements and design principles, and updated the IA from interview data.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Develop</strong></div><div class="cna-work-body">Shared iterations twice weekly, labeled end-to-end flows, and standardized core layouts on a 12-column grid.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Deliver</strong></div><div class="cna-work-body">Balanced user insights, stakeholder alignment, and engineering constraints, then tested high-fidelity prototypes through A/B studies.</div></div>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Design System &amp; Handoff</h2>
+        <div class="cna-screen-card">
+          <div class="cna-screen-header"><p class="cna-screen-type">Scalable foundation</p></div>
+          <h3>A shared component library made a complex intelligence product easier to evolve</h3>
+          <p class="cs-text">Reusable components supported rapid iteration across dense records, filters, chat, maps, and dashboards. Clearly labeled flows and description boxes gave engineering the context needed to implement edge cases consistently.</p>
+          <div class="cs-image"><img src="../images/bltn_design_process.png" alt="BLTN component library and documented engineering handoff flows"></div>
+          <p class="cs-caption">The system connected reusable interface parts with complete, annotated workflows for implementation.</p>
+        </div>
+        <div class="cs-image"><img src="../images/bltn_product_system.png" alt="Montage of BLTN dashboards, groups, chat, crime records, and geospatial views"></div>
+        <p class="cs-caption">One dark, information-dense visual system unified analytics, communication, records, and map-based investigation.</p>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Final Experience</h2>
+        <div class="cna-screen-grid">
+          <div class="cna-screen-card">
+            <div class="cna-screen-header"><p class="cna-screen-type">Smart Link</p></div>
+            <h3>AI surfaced likely connections across crimes and jurisdictions</h3>
+            <p class="cs-text">Smart Link scanned crime data, ranked possible relationships, and showed the supporting incidents on a shared map so officers could investigate a pattern rather than isolated records.</p>
+            <div class="cs-image"><img src="../images/bltn_smart_link.png" alt="BLTN Smart Link mapping AI-suggested connections between crimes in multiple states"></div>
+          </div>
+          <div class="cna-screen-card">
+            <div class="cna-screen-header"><p class="cna-screen-type">Dashboard</p></div>
+            <h3>Department-level analytics revealed activity and crime trends</h3>
+            <p class="cs-text">Visualizations compared nearby departments, summarized collaboration, and gave leadership a clearer view of intelligence reach and engagement.</p>
+            <div class="cs-image"><img src="../images/bltn_dashboard.png" alt="BLTN department dashboard with crime intelligence and collaboration charts"></div>
+          </div>
+          <div class="cna-screen-card">
+            <div class="cna-screen-header"><p class="cna-screen-type">Create Post</p></div>
+            <h3>Structured records made critical details easier to scan</h3>
+            <p class="cs-text">A familiar hierarchy organized dates, jurisdiction, location, narrative, people, vehicles, and evidence while supporting fast F-pattern reading.</p>
+            <div class="cs-image"><img src="../images/bltn_create_post.png" alt="BLTN incident record with structured fields and visual evidence"></div>
+          </div>
+          <div class="cna-screen-card">
+            <div class="cna-screen-header"><p class="cna-screen-type">Smart Search</p></div>
+            <h3>Purpose-built filters shortened the path to relevant intelligence</h3>
+            <p class="cs-text">Essential filters for incident type, department, date, creator, and intelligence category helped users narrow large record sets without building complex queries.</p>
+            <div class="cs-image"><img src="../images/bltn_smart_search.png" alt="BLTN search results with law-enforcement-specific filters"></div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Impact</h2>
+        <div class="cna-impact-visual"><div class="cna-impact-columns">
+          <div class="cna-impact-story-item"><div class="cna-impact-metric-block"><p class="cna-impact-number">300%</p><p class="cna-impact-label">increase in monthly active users</p></div><div class="cna-impact-copy-block"><p class="cna-impact-story-title">Adoption</p><p class="cna-impact-story-copy">Increased usage generated acquisition demo interest from LexisNexis.</p></div></div>
+          <div class="cna-impact-story-item"><div class="cna-impact-metric-block"><p class="cna-impact-number">400%+</p><p class="cna-impact-label">increase in pings and posts uploaded</p></div><div class="cna-impact-copy-block"><p class="cna-impact-story-title">Shared intelligence</p><p class="cna-impact-story-copy">The ping feature and mobile rollout expanded the volume of information contributed to the platform.</p></div></div>
+          <div class="cna-impact-story-item"><div class="cna-impact-metric-block"><p class="cna-impact-number">50%</p><p class="cna-impact-label">increase in crimes marked resolved</p></div><div class="cna-impact-copy-block"><p class="cna-impact-story-title">Operational value</p><p class="cna-impact-story-copy">BLTN became the central communications platform for a New England HIDTA program focused on drug-related crime.</p></div></div>
+        </div></div>
+        <div class="cna-screen-card">
+          <div class="cna-screen-header"><p class="cna-screen-type">Design recognition</p></div>
+          <h3>A' Design Award recognized BLTN's AI software innovation</h3>
+          <p class="cs-text">BLTN received a Bronze A' Design Award in the Information Technologies and Software Design category for its secure, collaborative application of AI, NLP, and geospatial intelligence.</p>
+          <div class="cs-image"><img src="../images/bltn_award_press.png" alt="News coverage announcing BLTN's Bronze A' Software Design Award"></div>
+          <p class="cs-caption">The award highlighted BLTN's approach to secure information sharing, crime-data visualization, and cross-jurisdiction collaboration.</p>
+        </div>
+      </section>
+    </article>
+    <footer class="footer">&copy; Chiwon Lee's Portfolio</footer>
+  </div>
+</body>
+</html>

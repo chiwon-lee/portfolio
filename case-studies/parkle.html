@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parkle — Chiwon Lee</title>
+  <link rel="stylesheet" href="../css/style.css?v=parkle-1">
+</head>
+<body>
+  <nav class="nav">
+    <a href="../index.html?v=parkle-1" class="nav-logo"><img src="../images/profile.jpg" alt="Chiwon Lee"></a>
+    <div class="nav-links">
+      <a href="../index.html?v=parkle-1">Portfolio</a><a href="../about.html">About</a><a href="../contact.html">Contact</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-menu').classList.toggle('open'); this.classList.toggle('active')"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="nav-menu">
+    <a href="../index.html?v=parkle-1" onclick="document.querySelector('.nav-menu').classList.remove('open')">Portfolio</a>
+    <a href="../about.html" onclick="document.querySelector('.nav-menu').classList.remove('open')">About</a>
+    <a href="../contact.html" onclick="document.querySelector('.nav-menu').classList.remove('open')">Contact</a>
+  </div>
+
+  <div class="page-content">
+    <article class="case-study">
+      <section class="cna-hero">
+        <p class="cna-kicker">Parkle</p>
+        <h1 class="cs-title">Increasing New York State Park visits through AI, AR, and playful exploration</h1>
+        <div class="cs-meta">
+          <span>WAM Equity Partners</span><span class="sep">|</span><span>Mobile, Social Impact, AI, AR/VR</span><span class="sep">|</span><span>2024</span><span class="sep">|</span><span>UX Lead</span>
+        </div>
+        <div class="cs-hero-image"><img src="../images/parkle_hero.png" alt="Parkle mobile screens showing park discovery, guided missions, and local rewards"></div>
+        <p class="cs-caption">Parkle turns a trip to a New York State Park into a personalized journey of discovery, play, and local connection.</p>
+        <div class="cna-overview-lines">
+          <p class="cs-text">New York State wanted to relieve overcrowding in New York City parks while encouraging residents to experience the restorative benefits of nature.</p>
+          <p class="cs-text">As UX Lead, I guided a six-month effort spanning competitive analysis, user research, synthesis, product definition, iterative prototyping, and high-fidelity design.</p>
+          <p class="cs-text">The resulting concept combines voice-first AI recommendations, lightweight VR previews, guided trails, AR nature missions, and rewards that connect visitors with nearby small businesses.</p>
+        </div>
+        <div class="cna-summary">
+          <div class="cna-summary-card"><p class="label">Product</p><p class="value">Smart mobile app for New York State Park discovery</p></div>
+          <div class="cna-summary-card"><p class="label">Scope</p><p class="value">Research, analysis, persona, low-fi, and high-fi design</p></div>
+          <div class="cna-summary-card"><p class="label">Timeline</p><p class="value">Feb–Aug 2024 · 6 months</p></div>
+          <div class="cna-summary-card"><p class="label">Team</p><p class="value">UX Lead, 2 product designers, 2 researchers, and PM</p></div>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Background &amp; Problem</h2>
+        <div class="cna-callout"><p class="cs-text">How might we design an accessible digital product that motivates New York City residents to visit New York State parks to relieve stress?</p></div>
+        <p class="cs-text">Urban residents face elevated mental-health risks, yet many of New York's most visible city parks are already heavily trafficked. The opportunity was to make the state's wider park network feel approachable, rewarding, and worth the trip.</p>
+        <div class="cna-problem-visual">
+          <div class="cna-problem-stat"><p class="cna-problem-number">20%</p><p class="cna-problem-title">Higher depression risk</p><p class="cna-problem-copy">Urban residents have a higher likelihood of depression than people living in rural areas.</p></div>
+          <div class="cna-problem-stat"><p class="cna-problem-number">62M</p><p class="cna-problem-title">Annual city-park visits</p><p class="cna-problem-copy">Central Park, the High Line, and Bryant Park collectively attract millions of visits each year.</p></div>
+          <div class="cna-problem-stat"><p class="cna-problem-number">1</p><p class="cna-problem-title">Restorative alternative</p><p class="cna-problem-copy">Nature-based activity can support individual and collective restoration beyond the city.</p></div>
+        </div>
+        <div class="cs-image"><img src="../images/parkle_problem_data.png" alt="Research data comparing park visitation and mental-health patterns for urban and rural residents"></div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Research &amp; Insights</h2>
+        <p class="cs-text">We surveyed 35 city residents through Google Forms, interviewed eight people over Zoom, and later tested alternatives with 10 participants through eye-tracking studies. The research revealed that visitors wanted more than directions: they wanted a reason to explore.</p>
+        <div class="cs-image"><img src="../images/parkle_research.png" alt="Parkle research synthesis with survey, interview, and eye-tracking findings"></div>
+        <div class="cna-work-grid">
+          <div class="cna-work-row"><div class="cna-work-label"><strong>71.4%</strong></div><div class="cna-work-body">said gamification would make them more likely to visit state parks.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>75%</strong></div><div class="cna-work-body">preferred parks that felt less crowded, reinforcing the opportunity beyond New York City.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>62.5%</strong></div><div class="cna-work-body">wanted to learn more about nature and wildlife during a park visit.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Attention</strong></div><div class="cna-work-body">Eye-tracking tests helped the team refine hierarchy and focus in key discovery and navigation screens.</div></div>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">From Research to Product System</h2>
+        <p class="cs-text">The team moved through more than 10 flow iterations across three-plus phases, using requirements, a primary persona, stakeholder mapping, and A/B testing to shape a coherent experience.</p>
+        <div class="cs-image"><img src="../images/parkle_design_process.png" alt="Parkle design iterations and connected mobile user flows in Figma"></div>
+        <div class="cna-work-grid">
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Discover</strong></div><div class="cna-work-body">Benchmarked competing experiences and gathered motivations, barriers, and expectations from city residents.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Define</strong></div><div class="cna-work-body">Translated findings into functional and non-functional requirements, a persona, and a stakeholder map.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Develop</strong></div><div class="cna-work-body">Iterated end-to-end flows and used A/B and eye-tracking studies to test interface alternatives.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Deliver</strong></div><div class="cna-work-body">Created a visual identity, reusable component library, and high-fidelity flows for the core experience.</div></div>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Final Experience</h2>
+        <div class="cna-screen-grid">
+          <div class="cna-screen-card">
+            <div class="cna-screen-header"><p class="cna-screen-type">Smart Discover</p></div>
+            <h3>Personalized recommendations make choosing a park feel effortless</h3>
+            <p class="cs-text">A voice-activated AI assistant suggests parks and hidden missions based on each visitor's interests, context, and preferred adventure.</p>
+            <div class="cs-image"><img src="../images/parkle_smart_discover.png" alt="Parkle Smart Discover voice assistant and personalized park recommendations"></div>
+          </div>
+          <div class="cna-screen-card">
+            <div class="cna-screen-header"><p class="cna-screen-type">Adventure View</p></div>
+            <h3>A lightweight virtual preview helps visitors know what to expect</h3>
+            <p class="cs-text">Visitors can explore a park overview, notable places, and available missions before committing to the journey.</p>
+            <div class="cs-image"><img src="../images/parkle_adventure_view.png" alt="Parkle Adventure View with an immersive virtual park overview"></div>
+          </div>
+          <div class="cna-screen-card">
+            <div class="cna-screen-header"><p class="cna-screen-type">Park Guide</p></div>
+            <h3>Personalized trails turn navigation into a guided adventure</h3>
+            <p class="cs-text">The guide connects routes, mission stops, and wearable directions so visitors can stay oriented without losing the feeling of exploration.</p>
+            <div class="cs-image"><img src="../images/parkle_park_guide.png" alt="Parkle personalized trail, mission, and wearable navigation experience"></div>
+          </div>
+          <div class="cna-screen-card">
+            <div class="cna-screen-header"><p class="cna-screen-type">AR Game</p></div>
+            <h3>Nature missions reward curiosity and active learning</h3>
+            <p class="cs-text">Playful augmented-reality challenges invite visitors to discover wildlife and earn coins while engaging with their surroundings.</p>
+            <div class="cs-image"><img src="../images/parkle_ar_game.png" alt="Parkle augmented-reality wildlife mission awarding points for completing an activity"></div>
+          </div>
+          <div class="cna-screen-card">
+            <div class="cna-screen-header"><p class="cna-screen-type">SMB Shop</p></div>
+            <h3>Mission rewards extend the visit into the local economy</h3>
+            <p class="cs-text">Visitors can exchange earned coins for nearby small-business coupons, creating a reward loop that benefits both explorers and local communities.</p>
+            <div class="cs-image"><img src="../images/parkle_smb_shop.png" alt="Parkle local rewards marketplace connecting mission points with small-business coupons"></div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Anticipated Impact</h2>
+        <p class="cs-text">Parkle was designed as a repeatable engagement model that could distribute park traffic, support wellbeing, and create value for the communities surrounding state parks.</p>
+        <div class="cna-impact-visual"><div class="cna-impact-columns">
+          <div class="cna-impact-story-item"><div class="cna-impact-metric-block"><p class="cna-impact-number">Explore</p><p class="cna-impact-label">more of New York State</p></div><div class="cna-impact-copy-block"><p class="cna-impact-story-title">Visitor distribution</p><p class="cna-impact-story-copy">Personalized discovery gives city residents a reason to consider less familiar parks beyond crowded urban destinations.</p></div></div>
+          <div class="cna-impact-story-item"><div class="cna-impact-metric-block"><p class="cna-impact-number">Restore</p><p class="cna-impact-label">through time in nature</p></div><div class="cna-impact-copy-block"><p class="cna-impact-story-title">Wellbeing</p><p class="cna-impact-story-copy">Guided outdoor activities make restorative nature experiences more approachable and engaging.</p></div></div>
+          <div class="cna-impact-story-item"><div class="cna-impact-metric-block"><p class="cna-impact-number">Reward</p><p class="cna-impact-label">visitors and communities</p></div><div class="cna-impact-copy-block"><p class="cna-impact-story-title">Local economy</p><p class="cna-impact-story-copy">The coin-and-coupon loop can direct new activity toward small businesses near participating parks.</p></div></div>
+        </div></div>
+        <div class="cna-callout"><p class="cs-text">The Parkle concept was submitted for consideration in the 2025 iF Design Award.</p></div>
+      </section>
+    </article>
+    <footer class="footer">&copy; Chiwon Lee's Portfolio</footer>
+  </div>
+</body>
+</html>

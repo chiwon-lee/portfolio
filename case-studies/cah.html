@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contract Agent Hub — Chiwon Lee</title>
+  <link rel="stylesheet" href="../css/style.css?v=cah-2">
+</head>
+<body>
+  <nav class="nav">
+    <a href="../index.html" class="nav-logo"><img src="../images/profile.jpg" alt="Chiwon Lee"></a>
+    <div class="nav-links">
+      <a href="../index.html?v=cah-1">Portfolio</a><a href="../about.html">About</a><a href="../contact.html">Contact</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-menu').classList.toggle('open'); this.classList.toggle('active')"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="nav-menu">
+    <a href="../index.html?v=cah-1" onclick="document.querySelector('.nav-menu').classList.remove('open')">Portfolio</a>
+    <a href="../about.html" onclick="document.querySelector('.nav-menu').classList.remove('open')">About</a>
+    <a href="../contact.html" onclick="document.querySelector('.nav-menu').classList.remove('open')">Contact</a>
+  </div>
+
+  <div class="page-content">
+    <article class="case-study">
+      <section class="cna-hero">
+        <p class="cna-kicker">Contract Agent Hub</p>
+        <h1 class="cs-title">Designing the AI-native front door for contract intelligence</h1>
+        <div class="cs-meta">
+          <span>Workday</span><span class="sep">|</span><span>Agentic AI, B2B SaaS, Web</span><span class="sep">|</span><span>2026</span><span class="sep">|</span><span>Lead Product Designer</span>
+        </div>
+        <div class="cs-hero-image"><img src="../images/cah_hero.png" alt="Final Contract Agent Hub with natural-language search, recent work, and an action-oriented contract table"></div>
+        <p class="cs-caption">A personalized command center that brings AI search, recent work, and time-sensitive actions into one focused workspace.</p>
+        <div class="cna-overview-lines">
+          <p class="cs-text">Following Workday's acquisition of Evisort, the platform needed to evolve from a traditional document repository into an agentic AI workspace.</p>
+          <p class="cs-text">I led the design of Contract Agent Hub: a personalized front door where legal teams can ask questions, find active work, and delegate contract tasks to specialized AI agents.</p>
+          <p class="cs-text">The redesign made advanced AI capabilities visible and actionable without losing the structure, control, and trust required for enterprise legal work.</p>
+        </div>
+        <div class="cna-summary">
+          <div class="cna-summary-card"><p class="label">Scope</p><p class="value">Product strategy, IA, interaction design, and research</p></div>
+          <div class="cna-summary-card"><p class="label">Audience</p><p class="value">Legal Ops leaders and contract professionals</p></div>
+          <div class="cna-summary-card"><p class="label">Timeline</p><p class="value">3 months</p></div>
+          <div class="cna-summary-card"><p class="label">Outcome</p><p class="value">A scalable, AI-first workspace tied to measurable growth</p></div>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Impact</h2>
+        <div class="cna-impact-visual"><div class="cna-impact-columns">
+          <div class="cna-impact-story-item"><div class="cna-impact-metric-block"><p class="cna-impact-number">~224%</p><p class="cna-impact-label">ARR growth following the platform's AI-native evolution</p></div><div class="cna-impact-copy-block"><p class="cna-impact-story-title">Business growth</p><p class="cna-impact-story-copy">The hub helped make AI value legible at the point where customers begin and return to their work.</p></div></div>
+          <div class="cna-impact-story-item"><div class="cna-impact-metric-block"><p class="cna-impact-number">~150%</p><p class="cna-impact-label">YoY growth in new AI-native customers</p></div><div class="cna-impact-copy-block"><p class="cna-impact-story-title">Platform adoption</p><p class="cna-impact-story-copy">A clearer AI-first entry point strengthened the product's value proposition for new customers.</p></div></div>
+          <div class="cna-impact-story-item"><div class="cna-impact-metric-block"><p class="cna-impact-number">1.1M</p><p class="cna-impact-label">contracts analyzed, representing 142% YoY processing growth</p></div><div class="cna-impact-copy-block"><p class="cna-impact-story-title">AI usage</p><p class="cna-impact-story-copy">Customers increasingly trusted the platform to analyze and act across their contract portfolios.</p></div></div>
+        </div></div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Problem</h2>
+        <div class="cna-callout"><p class="cs-text">The legacy experience presented an AI-native platform through a static, manual, and fragmented homepage.</p></div>
+        <div class="cna-problem-visual">
+          <div class="cna-problem-stat"><p class="cna-problem-number">1</p><p class="cna-problem-title">No personalization</p><p class="cna-problem-copy">Users had to manually configure views before the product could surface relevant information.</p></div>
+          <div class="cna-problem-stat"><p class="cna-problem-number">2</p><p class="cna-problem-title">Hidden intelligence</p><p class="cna-problem-copy">Advanced AI capabilities sat behind traditional tables, tabs, and filter-heavy search flows.</p></div>
+          <div class="cna-problem-stat"><p class="cna-problem-number">3</p><p class="cna-problem-title">Fragmented work</p><p class="cna-problem-copy">Documents, requests, dashboards, and actions lived in separate destinations with no unified home.</p></div>
+        </div>
+        <div class="cna-screen-card cna-state-before">
+          <div class="cna-screen-header"><p class="cna-screen-type">Legacy state</p></div>
+          <h3>A repository architecture obscured the platform's intelligence</h3>
+          <p class="cs-text">Folder directories and a rigid search grid made users assemble their own context before they could begin meaningful work.</p>
+          <div class="cs-image cah-wide-image"><img src="../images/cah_as_is.png" alt="Legacy Evisort document repository and complex search interface shown side by side"></div>
+          <p class="cs-caption">The previous experience centered navigation and configuration rather than decisions and actions.</p>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Vision</h2>
+        <div class="cna-screen-card cna-state-after">
+          <div class="cna-screen-header"><p class="cna-screen-type">Design principle</p></div>
+          <h3>Build a personalized, adaptive front door to the contract lifecycle</h3>
+          <p class="cs-text">The hub needed to immediately establish the product as an AI-native workspace while helping each user answer three practical questions: What needs my attention? What can AI do for me? Where should I act next?</p>
+        </div>
+        <div class="cna-work-grid">
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Ask</strong></div><div class="cna-work-body">Start with natural language and scoped suggestions so users can move from intent to an answer without building a search.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Orient</strong></div><div class="cna-work-body">Surface recently used documents and requests to restore context across collaborative legal work.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Act</strong></div><div class="cna-work-body">Organize time-sensitive work around actions, rationale, owners, lifecycle state, and due dates.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Adapt</strong></div><div class="cna-work-body">Let users save and customize filters around the legal workflows that matter to them.</div></div>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Information Architecture</h2>
+        <p class="cs-text">I translated business goals and product data into a hierarchy that moved AI from a hidden feature to the primary interaction model. The layout connected acquisition goals, AI-credit adoption, and monthly engagement to concrete user modules.</p>
+        <div class="cs-image cah-wide-image"><img src="../images/cah_business_goals_ia.png" alt="Information architecture evolution connecting business impact goals to an AI-native homepage hierarchy"></div>
+        <p class="cs-caption">Business goals drove the hierarchy: AI entry, credit-consuming workflows, active work, and reusable insight.</p>
+        <div class="cna-screen-card">
+          <div class="cna-screen-header"><p class="cna-screen-type">v4 architecture</p></div>
+          <h3>A search-first system unified questions, recent context, and action</h3>
+          <p class="cs-text">The v4 sync established a modular sequence: personalized greeting, scoped Ask AI input, recent collaborative work, and a flexible table with user-controlled filters.</p>
+          <div class="cs-image cah-tall-image"><img src="../images/cah_ia.png" alt="Detailed Contract Agent Hub v4 information architecture with search, recent work, and customizable table modules"></div>
+          <p class="cs-caption">The architecture separated stable modules from flexible controls, leaving room for future agent and dashboard expansion.</p>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Research &amp; Iteration</h2>
+        <p class="cs-text">Research with a Legal Ops Leader Admin persona revealed that legal teams wanted intelligence without visual noise. Three findings reshaped the experience.</p>
+        <div class="cna-work-grid">
+          <div class="cna-work-row"><div class="cna-work-label"><strong>The UI felt too loud</strong></div><div class="cna-work-body">I muted the palette and reduced competing signals so search and active work carried the hierarchy.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Tabs caused confusion</strong></div><div class="cna-work-body">I removed the insight-card tab system and replaced it with a clearer, filterable work surface.</div></div>
+          <div class="cna-work-row"><div class="cna-work-label"><strong>Filters felt rigid</strong></div><div class="cna-work-body">I introduced customizable, savable filters that could adapt to each legal workflow.</div></div>
+        </div>
+        <div class="cs-image cah-wide-image"><img src="../images/cah_iterations.png" alt="Two Contract Agent Hub iterations showing a colorful card-heavy concept and a calmer filterable concept"></div>
+        <p class="cs-caption">Early concepts explored a more intense agent-focused interface; research prompted a calmer, more focused direction.</p>
+        <div class="cna-screen-card">
+          <div class="cna-screen-header"><p class="cna-screen-type">Component decision</p></div>
+          <h3>Action cards evolved from dense summaries into trustworthy decision objects</h3>
+          <p class="cs-text">The final card architecture foregrounded identity, the AI assessment, supporting sources, a follow-up path, and one gated commitment action.</p>
+          <div class="cs-image cah-wide-image"><img src="../images/cah_action_card_ia.png" alt="Action card evolution from as-is through v2 and v3 with the final information architecture explained"></div>
+          <p class="cs-caption">Each card answers what happened, why AI surfaced it, what evidence supports it, and what the user can do next.</p>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Final Experience</h2>
+        <div class="cna-screen-card cna-state-after">
+          <div class="cna-screen-header"><p class="cna-screen-type">Adaptive workspace</p></div>
+          <h3>From static metrics to a workspace for delegating legal work</h3>
+          <p class="cs-text">The final hub combines natural-language AI, recent collaborative assets, and a customizable action table. Users can change the scope, refine their view, and move directly into the work surfaced by the system.</p>
+          <div class="cs-image"><img src="../images/cah_interaction.gif" alt="Animated Contract Agent Hub prototype showing customization of the home scope and work filters"></div>
+          <p class="cs-caption">The interaction model keeps customization lightweight and directly connected to the user's active legal scope.</p>
+        </div>
+        <div class="cna-screen-card">
+          <div class="cna-screen-header"><p class="cna-screen-type">Delivered solution</p></div>
+          <h3>A quiet command center for high-consequence work</h3>
+          <p class="cs-text">A muted visual system, a strong search affordance, and action-oriented data structures helped reposition the product from a clunky legal tool to an indispensable AI assistant.</p>
+          <div class="cs-image"><img src="../images/cah_hero.png" alt="Final Contract Agent Hub interface"></div>
+        </div>
+      </section>
+
+      <hr class="cs-divider">
+      <section class="cs-section cna-section">
+        <h2 class="cna-section-heading">Reflection</h2>
+        <div class="cna-callout cah-reflection-callout"><p class="cs-text">Designing for agentic AI is not just about dashboards that display data. It is about workspaces where people can confidently delegate to digital colleagues.</p></div>
+        <p class="cs-text">The central design challenge was balancing the density and control of enterprise legal software with the clarity of a modern AI experience. The answer was not more visible intelligence everywhere; it was a deliberate hierarchy that surfaced the right intelligence, evidence, and action at the right moment.</p>
+        <p class="cs-text">By cutting visual noise and making customization part of the workflow, the hub showed that powerful legal software can feel both trustworthy and beautifully simple.</p>
+      </section>
+    </article>
+    <footer class="footer">&copy; Chiwon Lee's Portfolio</footer>
+  </div>
+</body>
+</html>

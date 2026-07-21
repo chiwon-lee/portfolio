@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chiwon Lee's Portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=portfolio-grid-4">
 </head>
 <body>
 
@@ -15,7 +15,6 @@
     </a>
     <div class="nav-links">
       <a href="index.html">Portfolio</a>
-      <a href="experiments.html">Experiments</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </div>
@@ -26,7 +25,6 @@
 
   <div class="nav-menu">
     <a href="index.html" onclick="document.querySelector('.nav-menu').classList.remove('open')">Portfolio</a>
-    <a href="experiments.html" onclick="document.querySelector('.nav-menu').classList.remove('open')">Experiments</a>
     <a href="about.html" onclick="document.querySelector('.nav-menu').classList.remove('open')">About</a>
     <a href="contact.html" onclick="document.querySelector('.nav-menu').classList.remove('open')">Contact</a>
   </div>
@@ -44,6 +42,15 @@
 
     <!-- Projects -->
     <section class="projects">
+
+      <!-- CAH -->
+      <a href="case-studies/cah.html" class="project-card">
+        <div class="project-card-image" style="background: #f2f5f8;">
+          <img src="images/cah_hero.png" alt="Contract Agent Hub — personalized AI-native workspace for contract intelligence">
+        </div>
+        <h2>Designing the AI-native front door for contract intelligence</h2>
+        <p class="project-meta">Workday | Agentic AI, B2B SaaS, Web | 2026</p>
+      </a>
 
       <!-- CNA -->
       <a href="case-studies/cna.html" class="project-card">
@@ -70,6 +77,33 @@
         </div>
         <h2>Engineering the Legal "Concierge" for enterprise legal requests</h2>
         <p class="project-meta">Workday | Agentic AI, B2B SaaS, Web | 2025</p>
+      </a>
+
+      <!-- Parkle -->
+      <a href="case-studies/parkle.html" class="project-card">
+        <div class="project-card-image" style="background: #e5f3e7;">
+          <img src="images/parkle_hero.png" alt="Parkle mobile experience for discovering New York State Parks through AI, AR, and playful missions">
+        </div>
+        <h2>Increasing traffic for New York State Parks</h2>
+        <p class="project-meta">WAM Partners | Mobile, Social Impact, AI, AR/VR | 2024</p>
+      </a>
+
+      <!-- BLTN -->
+      <a href="case-studies/bltn.html" class="project-card">
+        <div class="project-card-image" style="background: #cad7f5;">
+          <img src="images/bltn_thumbnail.png" alt="BLTN crime intelligence platform displayed on a desktop monitor">
+        </div>
+        <h2>Helping law enforcement officers resolve crimes</h2>
+        <p class="project-meta">Multitude Insights | Web, Social Impact, AI | 2023</p>
+      </a>
+
+      <!-- LG International -->
+      <a href="case-studies/lgi.html" class="project-card">
+        <div class="project-card-image" style="background: #f8d3d6;">
+          <img src="images/lgi_thumbnail.png" alt="LG International website redesign — Future in Business Solution">
+        </div>
+        <h2>Attracting digital savvy talent to apply</h2>
+        <p class="project-meta">LG International | Web, Branding | 2021</p>
       </a>
 
     </section>
